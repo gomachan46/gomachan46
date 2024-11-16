@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm gomachan46</h1>
-<h3 align="center">Web/Mobile application developer. Ruby, JS, Swift, etc...</h3>
+<h3 align="center">Web/Mobile application developer. Ruby, JS, Swift, Golang, etc...</h3>
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gomachan46&layout=compact&count_private=true&langs_count=10" alt="gomachan46" /></p>
 
@@ -13,9 +13,9 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=gomachan46&label=Profile%20views&color=0e75b6&style=flat" alt="gomachan46" /> </p>
 <p align="left"> <a href="https://twitter.com/gomachan46" target="blank"><img src="https://img.shields.io/twitter/follow/gomachan46?logo=twitter&style=for-the-badge" alt="gomachan46" /></a> </p>
 
-- 🔭 I’m currently working on [RiLi, inc](https://corp.rili.tokyo/)
+- 🔭 I’m currently working on [REGALI, inc](https://regali.co.jp/)
 
-- 🌱 I’m currently learning **Next.js, Playwright, Go, etc...**
+- 🌱 I’m currently learning **Next.js, Playwright, Flutter, etc...**
 
 - 📝 I regularly write articles on [https://twitter.com/gomachan46](https://twitter.com/gomachan46)
 
