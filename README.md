@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm gomachan46</h1>
 <h3 align="center">Web/Mobile application developer. Ruby, JS, Swift, Golang, etc...</h3>
 
+<p align="center">Hello</p>
+
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gomachan46&layout=compact&count_private=true&langs_count=10" alt="gomachan46" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gomachan46&count_private=true&show_icons=true&hide=contribs,issues&include_all_commits=true" alt="gomachan46" /></p>
